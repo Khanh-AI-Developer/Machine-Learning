@@ -1,0 +1,7 @@
+torch==2.5.1+cu121
+transformers==4.40.1
+datasets==3.6.0
+pandas==2.2.3
+tqdm==4.67.1
+matplotlib==3.10.1
+seaborn==0.13.2

@@ -1,0 +1,2 @@
+# Ignore PyTorch model
+bert_model_best_main.pth
